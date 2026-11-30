@@ -1,6 +1,8 @@
 # Bank Customer Churn Analysis and Retention Pilot
 
-SQL analysis of why bank customers leave, with a recommendation and a test plan.
+SQL and Power BI analysis of why bank customers leave, with a recommendation and a test plan.
+
+![Dashboard overview](screenshots/02_overview.png)
 
 ## Question
 Who is leaving, and how much money is at risk?
@@ -16,6 +18,13 @@ Source: Kaggle, https://www.kaggle.com/datasets/sidramazam/customer-churn-analys
 ## Files
 - [churn_summary.pdf](churn_summary.pdf): one-page summary. Open this first.
 - [churn_analysis.sql](churn_analysis.sql): full SQL analysis (data checks, drivers, deep dive).
+- [bank_churn_dashboard.pdf](bank_churn_dashboard.pdf): Power BI dashboard, 5 pages, with a what-if slider on the Hotspot page.
+- [01_home.png](screenshots/01_home.png)
+- [02_overview.png](screenshots/02_overview.png)
+- [03_churn_drivers.png](screenshots/03_churn_drivers.png)
+- [04_hotspot.png](screenshots/04_hotspot.png)
+- [05_info.png](screenshots/05_info.png)
+- [bank_churn_dashboard.pbix](bank_churn_dashboard.pbix): Power BI file (open in Power BI Desktop)
 
 ## Tools
-SQL (PostgreSQL)
+SQL (PostgreSQL), Power BI
